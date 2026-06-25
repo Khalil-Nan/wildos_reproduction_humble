@@ -1,0 +1,43 @@
+# ROS / colcon generated directories (at any depth)
+build/
+install/
+log/
+
+# Python caches and environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+.venv-*/
+venv/
+
+# ROS runtime data
+.ros/
+*.bag
+*.db3
+*.mcap
+
+# Models and generated binaries
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.engine
+
+# Local datasets
+data/*
+!data/.gitkeep
+
+# Editor and agent-local state
+.vscode/
+.idea/
+.agents/
+.codex/
+
+# Large documentation artifact not needed at runtime
+src/nebula2-wildos-main/assets/teaser.svg
+
+# System files
+.DS_Store
+*~
